@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp.sp
+"btl_dktm_f4\startup_stm32f411xe.o"
+"btl_dktm_f4\fuzzy_logic.o"
+"btl_dktm_f4\fuzzy_logic_controller.o"
+"btl_dktm_f4\main.o"
+"btl_dktm_f4\stm32f4xx_it.o"
+"btl_dktm_f4\stm32f4xx_hal_msp.o"
+"btl_dktm_f4\stm32f4xx_hal_tim.o"
+"btl_dktm_f4\stm32f4xx_hal_tim_ex.o"
+"btl_dktm_f4\stm32f4xx_hal_rcc.o"
+"btl_dktm_f4\stm32f4xx_hal_rcc_ex.o"
+"btl_dktm_f4\stm32f4xx_hal_flash.o"
+"btl_dktm_f4\stm32f4xx_hal_flash_ex.o"
+"btl_dktm_f4\stm32f4xx_hal_flash_ramfunc.o"
+"btl_dktm_f4\stm32f4xx_hal_gpio.o"
+"btl_dktm_f4\stm32f4xx_hal_dma_ex.o"
+"btl_dktm_f4\stm32f4xx_hal_dma.o"
+"btl_dktm_f4\stm32f4xx_hal_pwr.o"
+"btl_dktm_f4\stm32f4xx_hal_pwr_ex.o"
+"btl_dktm_f4\stm32f4xx_hal_cortex.o"
+"btl_dktm_f4\stm32f4xx_hal.o"
+"btl_dktm_f4\stm32f4xx_hal_exti.o"
+"btl_dktm_f4\system_stm32f4xx.o"
+--strict --scatter "BTL_DKTM_F4\BTL_DKTM_F4.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "BTL_DKTM_F4.map" -o BTL_DKTM_F4\BTL_DKTM_F4.axf
